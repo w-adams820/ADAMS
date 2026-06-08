@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOCITÀ MOTORS | Ultra-Luxury Dealership</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">VELOCITÀ MOTORS</div>
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#masterpieces" id="nav-explore">Explore Models</a>
+            <a href="#masterpieces">Latest Arrivals</a>
+            <a href="#megacar">Custom Builds</a>
+            <a href="#">About</a>
+            <a href="#contact-sales">Contact</a>
+        </nav>
+        <div class="cart-btn">
+            <i class="fas fa-shopping-cart"></i> Cart
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <h1>VELOCITÀ MOTORS: DRIVE THE FUTURE.</h1>
+            <p>EXPLORE OUR ELITE COLLECTION. PURE ADRENALINE, UNMATCHED LUXURY.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="hero-explore-btn">EXPLORE COLLECTION</button>
+                <button class="btn-secondary" onclick="window.location.href='#contact-sales'">CONTACT SALES</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-container">
+        
+        <section id="masterpieces" class="showcase-section">
+            <h2 class="section-title">OUR LATEST MASTERPIECES</h2>
+            <div class="car-grid">
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="car-info">
+                        <h3>BMW M4 COMPETITION [G82] WIDEBODY</h3>
+                        <p class="specs">503 HP | 0-100 KM/H in 3.5s</p>
+                        <p class="price">$115,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1600706432502-75a0e2751982?auto=format&fit=crop&q=80&w=600');">
+                        <span class="badge">Click Active</span>
+                    </div>
+                    <div class="car-info">
+                        <h3>MERCEDES-AMG ONE [F1 HYBRID]</h3>
+                        <p class="specs">1,063 HP | 0-100 KM/H in 2.9s</p>
+                        <p class="price">$3,100,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="car-info">
+                        <h3>PORSCHE 911 GT3 RS [992]</h3>
+                        <p class="specs">518 HP | 0-100 KM/H in 3.2s</p>
+                        <p class="price">$265,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="extended-cars" class="car-grid hidden-grid">
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="car-info">
+                        <h3>FERRARI SF90 STRADALE</h3>
+                        <p class="specs">986 HP | E-4WD Hybrid</p>
+                        <p class="price">$524,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="car-info">
+                        <h3>LAMBORGHINI REVUELTO</h3>
+                        <p class="specs">1,001 HP | V12 Plug-In</p>
+                        <p class="price">$608,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="car-info">
+                        <h3>ASTON MARTIN VALOUR</h3>
+                        <p class="specs">705 HP | Twin-Turbo V12</p>
+                        <p class="price">$1,500,000+</p>
+                        <div class="card-actions">
+                            <button class="btn-details">Details</button>
+                            <button class="btn-purchase">PURCHASE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-split">
+            
+            <section id="megacar" class="megacar-spotlight">
+                <div class="megacar-bg-layer" style="background-image: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1200');"></div>
+                <div class="megacar-content">
+                    <span class="premium-tag">ULTRA-EXCLUSIVE APEX SPOTLIGHT</span>
+                    <h2>AURORA VELOCISSIMA ULTRALUXE GT</h2>
+                    <p class="megacar-price">$12,750,000+</p>
+                    <p class="megacar-desc">Quad-Turbo V16 Engine architecture augmented with a structural carbon fiber monocoque frame. Limited build production run of only 5 units globally.</p>
+                    <button class="btn-purchase gold-btn">INITIATE BESPOKE ACQUISITION</button>
+                </div>
+            </section>
+
+            <aside id="contact-sales" class="sidebar-widget-container">
+                
+                <div class="concierge-card">
+                    <h3>FOR MORE INFO</h3>
+                    <div class="concierge-profile">
+                        <div class="avatar-box" style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=300');"></div>
+                        <div class="profile-info">
+                            <h4>MATTHEW</h4>
+                            <span class="role">YOUR SALES CONCIERGE</span>
+                        </div>
+                    </div>
+                    <p class="contact-text">Need assistance? Contact MATTHEW with any questions about models or the purchase process.</p>
+                    <a href="tel:0509746177" class="phone-link"><i class="fas fa-phone-alt"></i> Tel: 0509746177</a>
+                </div>
+
+                <div class="mini-explore-grid">
+                    <h4>MORE EXPLORED MODELS</h4>
+                    <div class="mini-list">
+                        <div class="mini-item">
+                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1611245801097-46386fa3293a?auto=format&fit=crop&q=80&w=150');"></div>
+                            <div>
+                                <h5>Porsche Mission X</h5>
+                                <span>Concept Hypercar</span>
+                            </div>
+                        </div>
+                        <div class="mini-item">
+                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=150');"></div>
+                            <div>
+                                <h5>Pagani Utopia</h5>
+                                <span>V12 Track Monster</span>
+                            </div>
+                        </div>
+                        <div class="mini-item">
+                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=150');"></div>
+                            <div>
+                                <h5>Tesla Roadster</h5>
+                                <span>2026 Edition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div id="payment-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>SECURE PAYMENT OPTIONS</h2>
+                <button id="close-modal" class="btn-close">&times;</button>
+            </div>
+            <p class="modal-subtitle">Global verification stack active. Select your preferred financial router channel:</p>
+            
+            <div class="payment-tabs-container">
+                <div class="payment-group">
+                    <h3><i class="fas fa-credit-card"></i> Credit & Debit Cards</h3>
+                    <div class="icon-row">
+                        <i class="fab fa-cc-visa" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                        <i class="fab fa-cc-amex" title="American Express"></i>
+                        <i class="fab fa-cc-discover" title="Discover"></i>
+                    </div>
+                </div>
+
+                <div class="payment-group">
+                    <h3><i class="fas fa-university"></i> Online Banking</h3>
+                    <p class="info-note">Direct Swift/BIC Wire Networks, SEPA Instant Clearing Routing.</p>
+                </div>
+
+                <div class="payment-group">
+                    <h3><i class="fab fa-bitcoin"></i> Cryptocurrencies</h3>
+                    <div class="icon-row crypto-row">
+                        <span><i class="fab fa-btc"></i> BTC</span>
+                        <span><i class="fab fa-ethereum"></i> ETH</span>
+                        <span><i class="fas fa-dollar-sign"></i> USDT</span>
+                    </div>
+                    <span class="live-feed">● Live price feed connection established</span>
+                </div>
+
+                <div class="payment-group highlight-group">
+                    <h3><i class="fas fa-mobile-alt"></i> MOBILE MONEY</h3>
+                    <div class="icon-row wallet-row">
+                        <span class="wallet-badge mtn">MTN MoMo</span>
+                        <span class="wallet-badge mpesa">M-Pesa</span>
+                        <span class="wallet-badge orange">Orange Money</span>
+                        <span class="wallet-badge vodafone">Vodafone Cash</span>
+                    </div>
+                    <div class="network-diagram-box">
+                        <i class="fas fa-network-wired"></i> Automated routing across localized telecommunication wallets
+                    </div>
+                </div>
+            </div>
+            <button class="btn-primary full-width-btn" onclick="alert('Secure Checkout Pipeline Initialized.')">PROCEED TO COMPLIANCE</button>
+        </div>
+    </div>
+
+</body>
+</html>

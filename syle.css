@@ -1,0 +1,549 @@
+/* Base Resets & Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+    --bg-dark: #0a0a0a;
+    --bg-card: #141414;
+    --accent-gold: #d4af37;
+    --text-white: #ffffff;
+    --text-gray: #a0a0a0;
+    --navbar-light: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* Header Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--navbar-light);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #888;
+}
+
+.cart-btn {
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.85)), 
+                url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=1600') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-overlay h1 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+.hero-overlay p {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.hero-buttons button {
+    padding: 14px 28px;
+    margin: 0 10px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.hero-buttons button:hover {
+    transform: scale(1.03);
+}
+
+.btn-primary {
+    background-color: var(--text-white);
+    color: #000;
+}
+
+.btn-secondary {
+    background-color: #222;
+    color: var(--text-white);
+    border: 1px solid #444 !important;
+}
+
+/* Main Layout Wrapper */
+.main-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+/* Masterpieces Grid System */
+.showcase-section {
+    margin-bottom: 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.hidden-grid {
+    display: none;
+}
+
+.car-card {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #1f1f1f;
+}
+
+.car-img-placeholder {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--text-white);
+    color: #000;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.car-info {
+    padding: 24px;
+}
+
+.car-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.car-info .specs {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    margin-bottom: 12px;
+}
+
+.car-info .price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-details {
+    background-color: transparent;
+    color: var(--text-white);
+    border: 1px solid #333 !important;
+}
+
+.btn-purchase {
+    background-color: var(--text-white);
+    color: #000;
+}
+
+/* Mixed Split Sections (Spotlight + Sidebar) */
+.content-split {
+    display: grid;
+    grid-template-columns: 1.8fr 1.2fr;
+    gap: 40px;
+}
+
+@media (max-width: 968px) {
+    .content-split {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Megacar Ultra Section */
+.megacar-spotlight {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    min-height: 450px;
+    display: flex;
+    align-items: flex-end;
+    border: 1px solid #14b321;
+}
+
+.megacar-bg-layer {
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.megacar-spotlight::before {
+    content: '';
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background: linear-gradient(to top, rgba(10,10,10,0.95) 30%, rgba(10,10,10,0.2));
+    z-index: 2;
+}
+
+.megacar-content {
+    position: relative;
+    z-index: 3;
+    padding: 40px;
+}
+
+.premium-tag {
+    color: var(--accent-gold);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.megacar-content h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.megacar-price {
+    font-size: 1.8rem;
+    color: var(--accent-gold);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.megacar-desc {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    max-width: 550px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.gold-btn {
+    background-color: var(--accent-gold);
+    color: #000;
+    border: none;
+    padding: 14px 24px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Sidebar Widgets */
+.sidebar-widget-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.concierge-card {
+    background-color: var(--bg-card);
+    border: 1px solid #1f1f1f;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.concierge-card h3 {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.concierge-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.avatar-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 4px;
+    background-size: cover;
+    background-position: center;
+}
+
+.profile-info h4 {
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+}
+
+.profile-info .role {
+    font-size: 0.75rem;
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.contact-text {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.phone-link {
+    color: var(--text-white);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: inline-block;
+}
+
+.mini-explore-grid {
+    background-color: var(--bg-card);
+    border: 1px solid #1f1f1f;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.mini-explore-grid h4 {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    margin-bottom: 15px;
+}
+
+.mini-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mini-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mini-thumb {
+    width: 50px;
+    height: 50px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+
+.mini-item h5 {
+    font-size: 0.9rem;
+}
+
+.mini-item span {
+    font-size: 0.75rem;
+    color: var(--text-gray);
+}
+
+/* Modal Popup Engine Setup */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    color: #000000;
+    width: 90%;
+    max-width: 550px;
+    border-radius: 12px;
+    padding: 30px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.modal-header h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.modal-subtitle {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.payment-group {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.payment-group h3 {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-row {
+    display: flex;
+    gap: 15px;
+    font-size: 2rem;
+    color: #333;
+}
+
+.info-note {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+.crypto-row span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    background-color: #eee;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.live-feed {
+    font-size: 0.7rem;
+    color: green;
+    display: block;
+    margin-top: 5px;
+}
+
+.highlight-group {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #eaeaea;
+    margin-top: 10px;
+}
+
+.wallet-row {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.wallet-badge {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.mtn { background-color: #ffcc00; color: #000; }
+.mpesa { background-color: #4baf4f; }
+.orange { background-color: #ff6600; }
+.vodafone { background-color: #e60000; }
+
+.network-diagram-box {
+    font-size: 0.75rem;
+    color: #da3e3e;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.full-width-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #000;
+    color: #fff;
+}

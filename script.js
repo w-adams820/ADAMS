@@ -1,45 +1,59 @@
+/**
+ * UI Event Mapping Framework Implementation
+ * Automotive Dealership Layout Scripting Logic
+ */
 document.addEventListener("DOMContentLoaded", () => {
     
-    // Core Layout Element Targets
-    const paymentModal = document.getElementById("payment-modal");
-    const closeModalBtn = document.getElementById("close-modal");
-    const purchaseButtons = document.querySelectorAll(".btn-purchase");
-    
-    const heroExploreBtn = document.getElementById("hero-explore-btn");
-    const navExploreLink = document.getElementById("nav-explore");
-    const extendedCarsGrid = document.getElementById("extended-cars");
+    // Core Reference Objects
+    const navHeader = document.querySelector("header");
+    const paymentSidebar = document.getElementById("payment-sidebar");
+    const sidebarOverlay = document.getElementById("sidebar-overlay");
+    const openCartBtn = document.getElementById("open-cart-btn");
+    const closeCartBtn = document.getElementById("close-cart-btn");
+    const checkoutTriggers = document.querySelectorAll(".checkout-trigger");
 
-    // 1. Payment Modal Logic (Triggered by clicking any Purchase button)
-    purchaseButtons.forEach(button => {
-        button.addEventListener("click", () => {
-            paymentModal.classList.add("active");
-            document.body.style.overflow = "hidden"; // Disable background scrolling
+    /**
+     * Interface Automation Methods
+     */
+    function openCheckoutPanel() {
+        if (paymentSidebar && sidebarOverlay) {
+            paymentSidebar.classList.remove("translate-x-full");
+            sidebarOverlay.classList.remove("opacity-0", "pointer-events-none");
+            document.body.classList.add("overflow-hidden"); // Freezes scrolling while active
+        }
+    }
+
+    function closeCheckoutPanel() {
+        if (paymentSidebar && sidebarOverlay) {
+            paymentSidebar.classList.add("translate-x-full");
+            sidebarOverlay.classList.add("opacity-0", "pointer-events-none");
+            document.body.classList.remove("overflow-hidden"); // Restores browser canvas scrolling
+        }
+    }
+
+    /**
+     * Listener Bindings Assignment Loop
+     */
+    if (openCartBtn) openCartBtn.addEventListener("click", openCheckoutPanel);
+    if (closeCartBtn) closeCartBtn.addEventListener("click", closeCheckoutPanel);
+    if (sidebarOverlay) sidebarOverlay.addEventListener("click", closeCheckoutPanel);
+
+    // Apply interactive checkout link listeners to all purchase triggers mapping
+    checkoutTriggers.forEach(triggerElement => {
+        triggerElement.addEventListener("click", (e) => {
+            e.preventDefault();
+            openCheckoutPanel();
         });
     });
 
-    // Close Modal via 'X' Button
-    closeModalBtn.addEventListener("click", () => {
-        paymentModal.classList.remove("active");
-        document.body.style.overflow = "auto"; // Re-enable background scrolling
-    });
-
-    // Close Modal by clicking outside content wrapper
-    paymentModal.addEventListener("click", (e) => {
-        if (e.target === paymentModal) {
-            paymentModal.classList.remove("active");
-            document.body.style.overflow = "auto";
+    /**
+     * Scroll Alpha Channel Navigation Modifier Execution Loop
+     */
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 40) {
+            navHeader.classList.add("nav-scrolled");
+        } else {
+            navHeader.classList.remove("nav-scrolled");
         }
     });
-
-    // 2. Exploration / Loading More Vehicles logic
-    function revealExtendedCatalog(e) {
-        e.preventDefault();
-        extendedCarsGrid.style.display = "grid"; // Show hidden grid row
-        
-        // Soft scrolling animation focus shift
-        extendedCarsGrid.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-
-    heroExploreBtn.addEventListener("click", revealExtendedCatalog);
-    navExploreLink.addEventListener("click", revealExtendedCatalog);
 });

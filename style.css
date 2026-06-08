@@ -1,0 +1,54 @@
+/* Core Framework Customizations & Layout Modifiers */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0A0A0B;
+}
+
+/* Glassmorphism Panel Filter Blueprint Layer */
+.glass-panel {
+    background: rgba(22, 22, 26, 0.65);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Stylized Cyan Gradient Font Vector Treatment */
+.text-gradient-cyan {
+    background: linear-gradient(135deg, #00daf3 0%, #aef3ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Hover Accent Core Aura Dynamics Glow */
+.cyan-glow:hover {
+    box-shadow: 0 0 35px rgba(0, 218, 243, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Nav Header Alpha Modulation Modifier Rule */
+header.nav-scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Scrollbar Engineering Aesthetics overrides */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0A0A0B;
+}
+::-webkit-scrollbar-thumb {
+    background: #26262b;
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+}

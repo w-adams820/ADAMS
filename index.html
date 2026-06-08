@@ -1,175 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>VELOCITÀ MOTORS | Ultra-Luxury Dealership</title>
-    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bg-[#0A0A0B] text-[#e4e2e4] antialiased min-h-screen flex flex-col font-sans">
 
-    <header class="navbar">
-        <div class="logo">VELOCITÀ MOTORS</div>
-        <nav class="nav-links">
-            <a href="#">Home</a>
-            <a href="#masterpieces" id="nav-explore">Explore Models</a>
-            <a href="#masterpieces">Latest Arrivals</a>
-            <a href="#megacar">Custom Builds</a>
-            <a href="#">About</a>
-            <a href="#contact-sales">Contact</a>
-        </nav>
-        <div class="cart-btn">
-            <i class="fas fa-shopping-cart"></i> Cart
+    <header class="fixed top-0 left-0 w-full z-50 bg-white border-b border-gray-200 transition-all duration-300 px-6 lg:px-16 py-4 flex justify-between items-center text-black">
+        <div class="font-['Montserrat'] font-extrabold text-xl tracking-wider select-none text-black">
+            VELOCITÀ MOTORS
         </div>
+        <nav class="hidden md:flex items-center gap-8 font-['Montserrat'] text-xs font-bold uppercase tracking-widest">
+            <a class="text-black hover:opacity-60 transition-opacity" href="#">Home</a>
+            <a class="text-black hover:opacity-60 transition-opacity" href="#masterpieces">Explore Models</a>
+            <a class="text-black hover:opacity-60 transition-opacity" href="#masterpieces">Latest Arrivals</a>
+            <a class="text-black hover:opacity-60 transition-opacity" href="#megacar">Custom Builds</a>
+            <a class="text-black hover:opacity-60 transition-opacity" href="#">About</a>
+            <a class="text-black hover:opacity-60 transition-opacity" href="#concierge">Contact</a>
+        </nav>
+        <button id="open-cart-btn" class="flex items-center gap-2 font-['Montserrat'] text-xs font-bold uppercase tracking-widest text-black hover:opacity-60 transition-all">
+            <i class="fa-solid fa-bag-shopping text-sm"></i> Cart
+        </button>
     </header>
 
-    <section class="hero-section">
-        <div class="hero-overlay">
-            <h1>VELOCITÀ MOTORS: DRIVE THE FUTURE.</h1>
-            <p>EXPLORE OUR ELITE COLLECTION. PURE ADRENALINE, UNMATCHED LUXURY.</p>
-            <div class="hero-buttons">
-                <button class="btn-primary" id="hero-explore-btn">EXPLORE COLLECTION</button>
-                <button class="btn-secondary" onclick="window.location.href='#contact-sales'">CONTACT SALES</button>
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <img alt="Cinematic panoramic view of mountain pass at twilight" class="w-full h-full object-cover select-none" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=1920"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0B] via-transparent to-black/40"></div>
+            <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto space-y-6">
+            <h1 class="font-['Montserrat'] font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-tight">
+                VELOCITÀ MOTORS:<br><span class="text-gradient-cyan">DRIVE THE FUTURE.</span>
+            </h1>
+            <p class="font-['Inter'] font-semibold text-xs sm:text-sm tracking-[0.25em] text-gray-300 max-w-3xl mx-auto uppercase leading-loose">
+                Explore our elite collection. Pure adrenaline, unmatched luxury.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-6">
+                <a href="#masterpieces" class="px-10 py-4 bg-white text-black font-['Montserrat'] font-bold text-xs tracking-widest rounded-full uppercase hover:bg-neutral-200 transition-all shadow-xl shadow-black/20 cyan-glow">
+                    Explore Collection
+                </a>
+                <a href="#concierge" class="px-10 py-4 bg-transparent border border-white/30 text-white font-['Montserrat'] font-bold text-xs tracking-widest rounded-full uppercase hover:bg-white/10 hover:border-white/80 transition-all">
+                    Contact Sales
+                </a>
             </div>
         </div>
     </section>
 
-    <main class="main-container">
+    <main class="w-full max-w-[1440px] mx-auto px-6 lg:px-16 py-24 space-y-32 relative z-20">
         
-        <section id="masterpieces" class="showcase-section">
-            <h2 class="section-title">OUR LATEST MASTERPIECES</h2>
-            <div class="car-grid">
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=600');"></div>
-                    <div class="car-info">
-                        <h3>BMW M4 COMPETITION [G82] WIDEBODY</h3>
-                        <p class="specs">503 HP | 0-100 KM/H in 3.5s</p>
-                        <p class="price">$115,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1600706432502-75a0e2751982?auto=format&fit=crop&q=80&w=600');">
-                        <span class="badge">Click Active</span>
-                    </div>
-                    <div class="car-info">
-                        <h3>MERCEDES-AMG ONE [F1 HYBRID]</h3>
-                        <p class="specs">1,063 HP | 0-100 KM/H in 2.9s</p>
-                        <p class="price">$3,100,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=600');"></div>
-                    <div class="car-info">
-                        <h3>PORSCHE 911 GT3 RS [992]</h3>
-                        <p class="specs">518 HP | 0-100 KM/H in 3.2s</p>
-                        <p class="price">$265,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
-                        </div>
-                    </div>
-                </div>
+        <section id="masterpieces" class="space-y-12">
+            <div class="text-center space-y-2">
+                <h2 class="font-['Montserrat'] font-bold text-2xl lg:text-3xl tracking-widest uppercase">OUR LATEST MASTERPIECES</h2>
+                <div class="w-16 h-[2px] bg-cyan-400 mx-auto"></div>
             </div>
 
-            <div id="extended-cars" class="car-grid hidden-grid">
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=600');"></div>
-                    <div class="car-info">
-                        <h3>FERRARI SF90 STRADALE</h3>
-                        <p class="specs">986 HP | E-4WD Hybrid</p>
-                        <p class="price">$524,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-panel group rounded-2xl overflow-hidden flex flex-col transition-all duration-300">
+                    <div class="h-64 relative overflow-hidden bg-neutral-900">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Metallic silver widebody BMW M4 Competition" src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=800"/>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="font-['Montserrat'] font-bold text-lg tracking-wide text-white">BMW M4 Competition [G82]</h3>
+                            <p class="font-['Inter'] text-xs text-gray-400 leading-relaxed">TwinPower Turbo Inline-6 configuration with stylized precision high-performance custom widebody architecture layout.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <span class="block font-mono text-xl font-bold text-cyan-400">$115,000+</span>
+                            <div class="grid grid-cols-2 gap-3 font-['Montserrat'] text-[10px] font-bold tracking-widest">
+                                <button class="py-3.5 border border-white/20 text-white rounded-lg hover:bg-white/10 transition-colors uppercase">Details</button>
+                                <button class="py-3.5 bg-white text-black rounded-lg hover:bg-neutral-200 transition-colors uppercase checkout-trigger">PURCHASE</button>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&q=80&w=600');"></div>
-                    <div class="car-info">
-                        <h3>LAMBORGHINI REVUELTO</h3>
-                        <p class="specs">1,001 HP | V12 Plug-In</p>
-                        <p class="price">$608,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
+
+                <div class="glass-panel border-cyan-500/30 group rounded-2xl overflow-hidden flex flex-col transition-all duration-300">
+                    <div class="h-64 relative overflow-hidden bg-neutral-900">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Silver Mercedes-AMG One Hypercar" src="https://images.unsplash.com/photo-1600706432502-75a0e2751982?auto=format&fit=crop&q=80&w=800"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4">
+                            <button class="bg-white text-black font-['Montserrat'] font-extrabold text-xs tracking-widest px-6 py-3.5 rounded-full shadow-2xl flex items-center gap-2 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 checkout-trigger">
+                                <i class="fa-solid fa-cart-plus"></i> ADD TO CART
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="font-['Montserrat'] font-bold text-lg tracking-wide text-white">Mercedes-AMG One [F1 Hybrid]</h3>
+                            <p class="font-['Inter'] text-xs text-gray-400 leading-relaxed">Genuine street-legal E-Quad hybrid high efficiency structural platform containing formula direct component drive units.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <span class="block font-mono text-xl font-bold text-cyan-400">$3,100,000+</span>
+                            <div class="grid grid-cols-2 gap-3 font-['Montserrat'] text-[10px] font-bold tracking-widest">
+                                <button class="py-3.5 border border-white/20 text-white rounded-lg hover:bg-white/10 transition-colors uppercase">Details</button>
+                                <button class="py-3.5 bg-white text-black rounded-lg hover:bg-neutral-200 transition-colors uppercase checkout-trigger">PURCHASE</button>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="car-card">
-                    <div class="car-img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&q=80&w=600');"></div>
-                    <div class="car-info">
-                        <h3>ASTON MARTIN VALOUR</h3>
-                        <p class="specs">705 HP | Twin-Turbo V12</p>
-                        <p class="price">$1,500,000+</p>
-                        <div class="card-actions">
-                            <button class="btn-details">Details</button>
-                            <button class="btn-purchase">PURCHASE</button>
+
+                <div class="glass-panel group rounded-2xl overflow-hidden flex flex-col transition-all duration-300">
+                    <div class="h-64 relative overflow-hidden bg-neutral-900">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="British Racing Green Porsche 911 GT3 RS 992" src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=800"/>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="font-['Montserrat'] font-bold text-lg tracking-wide text-white">Porsche 911 GT3 RS [992]</h3>
+                            <p class="font-['Inter'] text-xs text-gray-400 leading-relaxed">British Racing Green track-focused high aerodynamic specification engineering variant built for downforce optimization.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <span class="block font-mono text-xl font-bold text-cyan-400">$265,000+</span>
+                            <div class="grid grid-cols-2 gap-3 font-['Montserrat'] text-[10px] font-bold tracking-widest">
+                                <button class="py-3.5 border border-white/20 text-white rounded-lg hover:bg-white/10 transition-colors uppercase">Details</button>
+                                <button class="py-3.5 bg-white text-black rounded-lg hover:bg-neutral-200 transition-colors uppercase checkout-trigger">PURCHASE</button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <div class="content-split">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             
-            <section id="megacar" class="megacar-spotlight">
-                <div class="megacar-bg-layer" style="background-image: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1200');"></div>
-                <div class="megacar-content">
-                    <span class="premium-tag">ULTRA-EXCLUSIVE APEX SPOTLIGHT</span>
-                    <h2>AURORA VELOCISSIMA ULTRALUXE GT</h2>
-                    <p class="megacar-price">$12,750,000+</p>
-                    <p class="megacar-desc">Quad-Turbo V16 Engine architecture augmented with a structural carbon fiber monocoque frame. Limited build production run of only 5 units globally.</p>
-                    <button class="btn-purchase gold-btn">INITIATE BESPOKE ACQUISITION</button>
+            <section id="megacar" class="lg:col-span-7 relative rounded-2xl overflow-hidden h-[620px] flex items-end border border-white/5 shadow-2xl group">
+                <div class="absolute inset-0 z-0 bg-black">
+                    <img class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-1000 select-none" alt="Gold and bronze Aurora Velocissima hypercar layout" src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1200"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0B] via-[#0A0A0B]/60 to-transparent"></div>
+                </div>
+                <div class="relative z-10 p-8 lg:p-12 space-y-4 max-w-xl">
+                    <span class="inline-block bg-amber-500/20 text-amber-400 font-mono text-[10px] font-bold tracking-widest px-3 py-1 rounded-full uppercase border border-amber-500/30">
+                        $10M+ Megacar Allocation
+                    </span>
+                    <h2 class="font-['Montserrat'] font-extrabold text-3xl lg:text-4xl tracking-tight text-white leading-tight uppercase">
+                        AURORA VELOCISSIMA ULTRALUXE GT
+                    </h2>
+                    <p class="font-mono text-2xl font-bold text-amber-400 tracking-wide">$12,750,000+</p>
+                    <p class="font-['Inter'] text-xs text-gray-400 leading-relaxed">
+                        An elite carbon-fiber technological statement asset featuring bespoke performance profiles tailored individually. Global distribution capped strictly at single digits.
+                    </p>
+                    <div class="pt-2">
+                        <button class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-black font-['Montserrat'] font-bold text-xs tracking-widest rounded-lg uppercase transition-all shadow-lg shadow-amber-500/10 checkout-trigger">
+                            Initiate Bespoke Acquisition
+                        </button>
+                    </div>
                 </div>
             </section>
 
-            <aside id="contact-sales" class="sidebar-widget-container">
+            <aside id="sidebar-widgets" class="lg:col-span-5 space-y-8 flex flex-col">
                 
-                <div class="concierge-card">
-                    <h3>FOR MORE INFO</h3>
-                    <div class="concierge-profile">
-                        <div class="avatar-box" style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=300');"></div>
-                        <div class="profile-info">
-                            <h4>MATTHEW</h4>
-                            <span class="role">YOUR SALES CONCIERGE</span>
+                <div id="concierge" class="glass-panel p-8 rounded-2xl space-y-6">
+                    <h3 class="font-['Montserrat'] font-bold text-xs tracking-widest text-gray-400 uppercase border-b border-white/5 pb-4">
+                        FOR MORE INFO
+                    </h3>
+                    <div class="flex items-center gap-5">
+                        <div class="w-20 h-20 rounded-xl overflow-hidden bg-neutral-800 border border-white/10 shrink-0">
+                            <img class="w-full h-full object-cover" alt="Matthew - Executive Sales Representative Profile" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"/>
+                        </div>
+                        <div>
+                            <h4 class="font-['Montserrat'] font-extrabold text-lg tracking-wide text-white">MATTHEW</h4>
+                            <span class="font-['Inter'] font-bold text-[10px] text-cyan-400 tracking-wider uppercase">YOUR SALES CONCIERGE</span>
                         </div>
                     </div>
-                    <p class="contact-text">Need assistance? Contact MATTHEW with any questions about models or the purchase process.</p>
-                    <a href="tel:0509746177" class="phone-link"><i class="fas fa-phone-alt"></i> Tel: 0509746177</a>
+                    <p class="font-['Inter'] text-xs text-gray-400 leading-relaxed">
+                        Need assistance? Contact MATTHEW with any questions about models or the purchase process.
+                    </p>
+                    <div class="pt-2">
+                        <a href="tel:0509746177" class="inline-flex items-center gap-3 font-mono text-lg font-bold text-white hover:text-cyan-400 transition-colors tracking-wide bg-white/5 border border-white/10 px-5 py-3 rounded-xl w-full sm:w-auto justify-center">
+                            <i class="fa-solid fa-phone text-xs text-cyan-400"></i> Tel: 0509746177
+                        </a>
+                    </div>
                 </div>
 
-                <div class="mini-explore-grid">
-                    <h4>MORE EXPLORED MODELS</h4>
-                    <div class="mini-list">
-                        <div class="mini-item">
-                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1611245801097-46386fa3293a?auto=format&fit=crop&q=80&w=150');"></div>
+                <div class="glass-panel p-8 rounded-2xl space-y-6">
+                    <h4 class="font-['Montserrat'] font-bold text-xs tracking-widest text-gray-400 uppercase border-b border-white/5 pb-4">
+                        MORE EXPLORED MODELS
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-2 rounded-xl hover:bg-white/5 border border-transparent hover:border-white/5 transition-all cursor-pointer group">
+                            <div class="w-16 h-16 rounded-lg overflow-hidden bg-neutral-900 shrink-0">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="Porsche Mission X preview profile" src="https://images.unsplash.com/photo-1611245801097-46386fa3293a?auto=format&fit=crop&q=80&w=200"/>
+                            </div>
                             <div>
-                                <h5>Porsche Mission X</h5>
-                                <span>Concept Hypercar</span>
+                                <h5 class="font-['Montserrat'] font-bold text-sm text-white">Porsche Mission X</h5>
+                                <p class="font-['Inter'] text-[11px] text-gray-400">High-Performance EV Architecture Concept</p>
                             </div>
                         </div>
-                        <div class="mini-item">
-                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=150');"></div>
+                        <div class="flex items-center gap-4 p-2 rounded-xl hover:bg-white/5 border border-transparent hover:border-white/5 transition-all cursor-pointer group">
+                            <div class="w-16 h-16 rounded-lg overflow-hidden bg-neutral-900 shrink-0">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="Pagani Utopia preview profile" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=200"/>
+                            </div>
                             <div>
-                                <h5>Pagani Utopia</h5>
-                                <span>V12 Track Monster</span>
+                                <h5 class="font-['Montserrat'] font-bold text-sm text-white">Pagani Utopia</h5>
+                                <p class="font-['Inter'] text-[11px] text-gray-400">Hypercar Carbon-Titanium Masterpiece</p>
                             </div>
                         </div>
-                        <div class="mini-item">
-                            <div class="mini-thumb" style="background-image: url('https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=150');"></div>
+                        <div class="flex items-center gap-4 p-2 rounded-xl hover:bg-white/5 border border-transparent hover:border-white/5 transition-all cursor-pointer group">
+                            <div class="w-16 h-16 rounded-lg overflow-hidden bg-neutral-900 shrink-0">
+                                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="Tesla Roadster preview profile" src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=200"/>
+                            </div>
                             <div>
-                                <h5>Tesla Roadster</h5>
-                                <span>2026 Edition</span>
+                                <h5 class="font-['Montserrat'] font-bold text-sm text-white">Tesla Roadster 2024</h5>
+                                <p class="font-['Inter'] text-[11px] text-gray-400">Electric Aero Dynamics Platform Model</p>
                             </div>
                         </div>
                     </div>
@@ -178,56 +215,94 @@
         </div>
     </main>
 
-    <div id="payment-modal" class="modal-overlay">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2>SECURE PAYMENT OPTIONS</h2>
-                <button id="close-modal" class="btn-close">&times;</button>
+    <div id="sidebar-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] opacity-0 pointer-events-none transition-opacity duration-500"></div>
+    <aside id="payment-sidebar" class="fixed right-0 top-0 h-full w-full max-w-md bg-white text-black z-[110] shadow-2xl translate-x-full transition-transform duration-500 flex flex-col p-8 overflow-y-auto">
+        
+        <div class="flex justify-between items-start border-b border-gray-100 pb-5">
+            <div>
+                <h3 class="font-['Montserrat'] font-extrabold text-lg uppercase tracking-wide text-black">SECURE PAYMENT OPTIONS</h3>
+                <p class="font-['Inter'] text-xs text-gray-400 mt-1">Select an active global payment routing gateway channel</p>
             </div>
-            <p class="modal-subtitle">Global verification stack active. Select your preferred financial router channel:</p>
-            
-            <div class="payment-tabs-container">
-                <div class="payment-group">
-                    <h3><i class="fas fa-credit-card"></i> Credit & Debit Cards</h3>
-                    <div class="icon-row">
-                        <i class="fab fa-cc-visa" title="Visa"></i>
-                        <i class="fab fa-cc-mastercard" title="Mastercard"></i>
-                        <i class="fab fa-cc-amex" title="American Express"></i>
-                        <i class="fab fa-cc-discover" title="Discover"></i>
-                    </div>
-                </div>
-
-                <div class="payment-group">
-                    <h3><i class="fas fa-university"></i> Online Banking</h3>
-                    <p class="info-note">Direct Swift/BIC Wire Networks, SEPA Instant Clearing Routing.</p>
-                </div>
-
-                <div class="payment-group">
-                    <h3><i class="fab fa-bitcoin"></i> Cryptocurrencies</h3>
-                    <div class="icon-row crypto-row">
-                        <span><i class="fab fa-btc"></i> BTC</span>
-                        <span><i class="fab fa-ethereum"></i> ETH</span>
-                        <span><i class="fas fa-dollar-sign"></i> USDT</span>
-                    </div>
-                    <span class="live-feed">● Live price feed connection established</span>
-                </div>
-
-                <div class="payment-group highlight-group">
-                    <h3><i class="fas fa-mobile-alt"></i> MOBILE MONEY</h3>
-                    <div class="icon-row wallet-row">
-                        <span class="wallet-badge mtn">MTN MoMo</span>
-                        <span class="wallet-badge mpesa">M-Pesa</span>
-                        <span class="wallet-badge orange">Orange Money</span>
-                        <span class="wallet-badge vodafone">Vodafone Cash</span>
-                    </div>
-                    <div class="network-diagram-box">
-                        <i class="fas fa-network-wired"></i> Automated routing across localized telecommunication wallets
-                    </div>
-                </div>
-            </div>
-            <button class="btn-primary full-width-btn" onclick="alert('Secure Checkout Pipeline Initialized.')">PROCEED TO COMPLIANCE</button>
+            <button id="close-cart-btn" class="text-neutral-400 hover:text-black transition-colors p-1">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
         </div>
-    </div>
 
+        <div class="flex-grow py-6 space-y-5">
+            <div class="border border-gray-100 rounded-xl p-5 bg-neutral-50/50 space-y-3">
+                <h4 class="font-['Montserrat'] font-bold text-xs tracking-wider uppercase text-neutral-500 flex items-center gap-2">
+                    <i class="fa-regular fa-credit-card text-sm text-black"></i> Credit & Debit Cards
+                </h4>
+                <div class="flex gap-4 text-2xl text-neutral-700 pt-1">
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-amex" title="American Express"></i>
+                </div>
+            </div>
+
+            <div class="border border-gray-100 rounded-xl p-5 bg-neutral-50/50 space-y-2">
+                <h4 class="font-['Montserrat'] font-bold text-xs tracking-wider uppercase text-neutral-500 flex items-center gap-2">
+                    <i class="fa-solid fa-building-columns text-sm text-black"></i> Online Banking
+                </h4>
+                <p class="font-['Inter'] text-xs text-neutral-600 leading-relaxed">
+                    Direct automated settlement pipelines supporting institutional high-liquidity bank wires and swift network protocols.
+                </p>
+            </div>
+
+            <div class="border border-gray-100 rounded-xl p-5 bg-neutral-50/50 space-y-3">
+                <h4 class="font-['Montserrat'] font-bold text-xs tracking-wider uppercase text-neutral-500 flex items-center gap-2">
+                    <i class="fa-brands fa-bitcoin text-sm text-black"></i> Cryptocurrencies
+                </h4>
+                <div class="flex items-center gap-2 text-xs font-mono font-bold text-neutral-700">
+                    <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded border border-amber-200 flex items-center gap-1.5">
+                        <i class="fa-brands fa-btc"></i> Bitcoin Active Node
+                    </span>
+                </div>
+            </div>
+
+            <div class="border border-cyan-100 rounded-xl p-5 bg-cyan-50/30 space-y-4">
+                <div class="flex justify-between items-center">
+                    <h4 class="font-['Montserrat'] font-bold text-xs tracking-wider uppercase text-cyan-800 flex items-center gap-2">
+                        <i class="fa-solid fa-mobile-screen-button text-sm"></i> MOBILE MONEY
+                    </h4>
+                    <span class="font-['Inter'] text-[9px] font-bold tracking-widest bg-cyan-600 text-white px-2 py-0.5 rounded-full uppercase">Regional Terminals</span>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-2 text-[10px] font-['Montserrat'] font-extrabold text-white text-center tracking-wide">
+                    <div class="bg-[#ffcc00] text-black py-2.5 rounded-lg border border-[#e6b800]">Vodafone Cash</div>
+                    <div class="bg-[#ffcb05] text-black py-2.5 rounded-lg border border-[#e6b700]">MTN MoMo</div>
+                    <div class="bg-[#ff6600] py-2.5 rounded-lg border border-[#e65c00] col-span-2">Orange Money</div>
+                </div>
+
+                <div class="flex items-center gap-2 text-[11px] text-cyan-700/80 bg-white/80 p-3 rounded-lg border border-cyan-100/60 font-medium">
+                    <i class="fa-solid fa-circle-nodes text-xs text-cyan-600 animate-pulse"></i>
+                    <span>Automatic wallet ecosystem validation processing routing loop active.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-100 pt-5 space-y-3 mt-auto">
+            <button class="w-full py-4 bg-black hover:bg-neutral-800 text-white font-['Montserrat'] font-bold text-xs tracking-widest rounded-lg uppercase transition-all shadow-xl shadow-black/10" onclick="alert('Transaction Interface Pipeline Initiated.')">
+                PROCEED TO FINAL SETTLEMENT
+            </button>
+            <p class="text-center font-['Inter'] text-[10px] text-neutral-400">
+                <i class="fa-solid fa-lock text-emerald-600 mr-1"></i> End-to-end multi-token security mapping layers active.
+            </p>
+        </div>
+    </aside>
+
+    <footer class="mt-auto bg-[#0a0a0b] border-t border-white/5 py-12 text-sm text-gray-500">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-16 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="font-['Inter'] text-xs tracking-wide">
+                &copy; 2026 <span class="font-['Montserrat'] font-bold text-white tracking-wider">VELOCITÀ MOTORS</span>. Engineered for the Elite. Global HQ: Milan, IT.
+            </p>
+            <div class="flex gap-6 font-['Montserrat'] text-[11px] font-bold uppercase tracking-wider">
+                <a class="hover:text-white transition-colors" href="#">Privacy Framework</a>
+                <a class="hover:text-white transition-colors" href="#">Terms Matrix</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

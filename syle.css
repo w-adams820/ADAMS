@@ -209,8 +209,8 @@ body {
 }
 
 .btn-purchase {
-    background-color: var(--text-white);
-    color: #000;
+    background-color: var(--text-red);
+    color: #d11313;con
 }
 
 /* Mixed Split Sections (Spotlight + Sidebar) */
